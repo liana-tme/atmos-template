@@ -1,0 +1,26 @@
+/* Loading: the label hides while the spinner turns in its place. */
+.loading > :nth-child(2) {
+  visibility: hidden;
+}
+
+/* The spinner: a thin ring, dark at its head and fading to grey, turning. */
+.spinner {
+  background: conic-gradient(var(--color-black) 7deg, var(--color-text-muted) 342deg);
+  border-radius: 50%;
+  mask-image: radial-gradient(
+    farthest-side,
+    transparent calc(100% - var(--spacing-spinner-stroke)),
+    black calc(100% - var(--spacing-spinner-stroke))
+  );
+  animation: turn var(--motion-spinner) linear infinite;
+}
+@keyframes turn {
+  to {
+    rotate: 1turn;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: calc(var(--motion-spinner) * 3);
+  }
+}

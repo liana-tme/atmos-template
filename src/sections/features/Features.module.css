@@ -1,0 +1,127 @@
+/* The feature pictures fade out towards their bottom; the overview's striped strip. */
+.overview {
+  mask-image: var(--overview-fade);
+  -webkit-mask-image: var(--overview-fade);
+}
+.team {
+  mask-image: var(--team-fade);
+  -webkit-mask-image: var(--team-fade);
+}
+.alerts {
+  mask-image: var(--alerts-fade);
+  -webkit-mask-image: var(--alerts-fade);
+}
+.hatch {
+  background: var(--hatch);
+}
+
+/* ---------- Live loops: they run only while the picture is on screen ([data-live]); none with reduce motion ---------- */
+
+/* overview: a figure that changes rolls up into place; the stripes slide sideways */
+.roll {
+  animation: roll var(--motion-roll) var(--ease-soft) both;
+}
+@keyframes roll {
+  from {
+    translate: 0 100%;
+    opacity: 0;
+  }
+}
+[data-live] .hatch {
+  animation: hatch var(--motion-hatch) linear infinite;
+}
+@keyframes hatch {
+  to {
+    background-position: var(--spacing-hatch-step) 0;
+  }
+}
+
+/* team: the pointer glides between menu items and clicks; the item under it lights up when it arrives */
+.cursor {
+  top: calc(var(--spacing-feature-item) + 0.5lh - var(--spacing-cursor-rays));
+  left: calc(var(--spacing-feature-item) + var(--spacing-cursor-left) - var(--spacing-cursor-rays));
+  translate: 0 calc(var(--item) * (1lh + var(--spacing-feature-item)));
+  transition: translate var(--motion-cursor) var(--ease-soft);
+}
+.press {
+  transform-origin: var(--spacing-cursor-rays) var(--spacing-cursor-rays);
+  animation: press var(--motion-click) var(--ease-soft) var(--motion-cursor) both;
+}
+@keyframes press {
+  50% {
+    scale: var(--cursor-press);
+  }
+}
+.rays {
+  opacity: 0;
+  animation: rays var(--motion-click) ease-out var(--motion-cursor) both;
+}
+@keyframes rays {
+  40% {
+    opacity: 1;
+  }
+}
+.menuItem {
+  transition: color var(--motion-click) var(--ease-soft);
+}
+.menuItem[data-active],
+.menuItem[data-active] .menuItem {
+  transition-delay: var(--motion-cursor);
+}
+
+/* alerts: the alert comes and goes; a wave runs across the ticks */
+[data-live] .notice {
+  animation: notice var(--motion-notice) var(--ease-soft) infinite;
+}
+@keyframes notice {
+  0% {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--spacing-notice-drop));
+  }
+  8%,
+  82% {
+    opacity: 1;
+    translate: 0 0;
+  }
+  92%,
+  100% {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--spacing-notice-drop));
+  }
+}
+.tick {
+  --tick-lit: var(--color-text-primary); /* a tick turns white as the wave passes ... */
+  transform-origin: bottom;
+}
+.tickMain {
+  --tick-lit: var(--color-accent); /* ... the middle one stays accent */
+}
+[data-live] .tick {
+  animation: tick var(--motion-ticks) var(--ease-soft) calc(var(--i) * var(--motion-tick-step)) infinite;
+}
+@keyframes tick {
+  0%,
+  30%,
+  100% {
+    scale: 1 1;
+  }
+  12% {
+    scale: 1 var(--tick-rise);
+    background-color: var(--tick-lit);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roll,
+  .press,
+  .rays,
+  [data-live] .hatch,
+  [data-live] .notice,
+  [data-live] .tick {
+    animation: none;
+  }
+  .cursor,
+  .menuItem {
+    transition: none;
+  }
+}

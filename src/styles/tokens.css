@@ -1,0 +1,976 @@
+/*
+ * Atmos design tokens — the single source of every design value.
+ * Property of Luna UI.
+ *
+ * Sections and components read values ONLY from here, through Tailwind classes
+ * (bg-page, text-text-secondary, px-section-x, type-h2, ...).
+ * Tailwind's default palette, spacing scale, radii and shadows are switched off,
+ * so a value outside this file simply has no class.
+ *
+ * Source: the Atmos design (color styles, text styles, reference sections).
+ * Breakpoints (mobile first): phone < 810, tablet md >= 810, desktop lg >= 1200.
+ * Section-specific values are added below as sections are built,
+ * each with a comment "desktop / tablet / phone".
+ */
+
+/* "static": always output every variable, even if no class uses it yet */
+@theme static {
+  /* ---------- Breakpoints ---------- */
+  --breakpoint-*: initial;
+  --breakpoint-md: 810px;   /* tablet layout */
+  --breakpoint-lg: 1200px;  /* desktop layout */
+  --container-*: initial;
+
+  /* ---------- Colors (named by role; design style name in brackets) ---------- */
+  --color-*: initial;
+
+  /* backgrounds */
+  --color-page: #0d0d0d;                           /* page background (Background) */
+  --color-black: #010101;                          /* deepest black: sky behind the stars (Black) */
+  --color-black-50: rgb(13 13 13 / 0.5);           /* dark glass over visuals (Black 50%) */
+  --color-black-40: rgb(13 13 13 / 0.4);           /* (Black 40%) */
+  --color-accent-bg: #0f1a38;                      /* deep blue panels and icon wells (Accent BG) */
+
+  /* text */
+  --color-text-primary: #ffffff;                   /* headings and key text (White) */
+  --color-text-secondary: #d1d1d1;                 /* supporting text (Secondary) */
+  --color-text-muted: #ababab;                     /* quiet text, captions (Light Gray) */
+  --color-text-placeholder: rgb(255 255 255 / 0.42); /* placeholders, unrevealed words (White 42% Placeholder) */
+  --color-white: #ffffff;                          /* solid white fills and icons (White) */
+
+  /* brand blue */
+  --color-accent: #7da0ff;                         /* tags, highlights, the sphere (Accent) */
+  --color-accent-secondary: #3156c4;               /* deeper blue: stars, gradients (Accent Secondary) */
+  --color-accent-40: rgb(125 160 255 / 0.4);       /* (Accent 40%) */
+  --color-accent-24: rgb(125 160 255 / 0.24);      /* (Accent 24%) */
+  --color-accent-20: rgb(125 160 255 / 0.2);       /* empty part of a level bar */
+
+  /* white glass: fills, outlines and dividers on the dark page */
+  --color-white-24: rgb(255 255 255 / 0.24);       /* (White 24%) */
+  --color-white-20: rgb(255 255 255 / 0.2);        /* legal pages: the thin line under the title */
+  --color-white-12: rgb(255 255 255 / 0.12);       /* (White 12%) */
+  --color-white-10: rgb(255 255 255 / 0.1);        /* thin dividing lines */
+  --color-white-8: rgb(255 255 255 / 0.08);        /* (White 8%) */
+  --color-white-6: rgb(255 255 255 / 0.06);        /* (White 6%) */
+  --color-globe-ocean: rgb(13 13 13 / 0.5);        /* the globe's sea (Black 50%) */
+  --color-chart: rgb(35 73 176);                   /* the CTA chart's area, at its top */
+  --color-white-5: rgb(255 255 255 / 0.05);        /* striped strip outline */
+  --color-white-4: rgb(255 255 255 / 0.04);        /* (White 4%) */
+
+  /* status */
+  --color-error: #ff5f54;                          /* (Error (Red)) */
+  --color-warning: #ffbe32;                        /* (Warning (Yellow)) */
+  --color-success: #2fc941;                        /* live indicator, positive change (Success (Green)) */
+
+  /* button */
+  --color-menu-shadow-1: rgb(0 0 0 / 0.33);        /* pop-up menu shadow: close ... */
+  --color-menu-shadow-2: rgb(0 0 0 / 0.38);
+  --color-menu-shadow-3: rgb(0 0 0 / 0.59);        /* ... to far */
+  --color-button-line-hover: #999aa3;              /* glass button outline on hover */
+  --color-button-glow: rgb(81 106 164 / 0.8);      /* glass button: blue glow on hover */
+  --color-button-glow-off: rgb(81 106 164 / 0);    /* ... the same glow, unseen (so it can fade in) */
+  --color-button-drop: rgb(1 2 4 / 0.2);           /* glass button: small shadow under it */
+  --color-button-drop-hover: rgb(1 2 4 / 0.87);    /* ... darker on hover */
+
+  /* home hero */
+  --color-hero-wordmark-from: #a6a6a6;             /* the big wordmark: grey at the bottom ... */
+  --color-hero-wordmark-to: #466acd;               /* ... blue at the top */
+  --color-hero-shade-top: #020204;                 /* dark blurred oval over the top of the hero ... */
+  --color-hero-shade-bottom: #061947;              /* ... deep blue at its bottom */
+  --color-hero-glow-1: rgb(11 13 20 / 0);          /* blue glow rising from the bottom of the hero, top (clear) ... */
+  --color-hero-glow-2: #011a6b;
+  --color-hero-glow-3: #0a38ab;
+  --color-hero-glow-4: #1153fa;
+  --color-hero-glow-5: #2f61f7;
+  --color-hero-glow-6: #2b64ff;
+  --color-footer-glow-3: #042c8f;                  /* the footer's glow: its own middle and bottom blues ... */
+  --color-footer-glow-5: #4372fe;
+  --color-footer-glow-6: #3369ff;
+  --color-footer-glow-7: #769af5;
+  --color-hero-glow-7: #6992fa;                    /* ... to light blue at the bottom */
+
+  /* ---------- Fonts ---------- */
+  --font-*: initial;
+  --font-sans: var(--font-inter), system-ui, sans-serif;               /* body text */
+  --font-display: var(--font-inter-display), system-ui, sans-serif;    /* headings */
+  --font-tag: var(--font-trispace), ui-monospace, monospace;           /* tags */
+  --font-logo: var(--font-hooskai), system-ui, sans-serif;             /* the "Atmos" wordmark */
+
+  /* ---------- Spacing ---------- */
+  --spacing-*: initial;
+  --spacing-0: 0px;
+  --spacing-hairline: 1px;
+  --spacing-paragraph: 20px;     /* space between paragraphs (body styles, Tag) */
+  --spacing-paragraph-lg: 40px;  /* space after a heading inside rich text (Heading 2 – 6) */
+
+  /* layout */
+  --spacing-section-x: 20px;     /* page padding, sides: 36 / 30 / 20 */
+  --spacing-content: 1200px;     /* widest content */
+
+  /* navigation */
+  --spacing-nav-y: 20px;         /* bar padding, top & bottom (all widths) */
+  --spacing-nav-gap: 42px;       /* between the status block and the button */
+  --spacing-nav-lines: 4px;      /* between "System active" and the clock; between the dot and its text */
+  --spacing-pulse-w: 12px;       /* live dot box */
+  --spacing-pulse-h: 13px;
+  --spacing-pulse-dot: 5px;      /* the dot */
+  --spacing-pulse-ring: 10px;    /* its ring, resting ... */
+  --spacing-pulse-ring-big: 18px; /* ... and grown */
+
+  /* glass button */
+  --spacing-button-x: 18px;      /* glass button padding, sides */
+  --spacing-button-x-white: 24px; /* white button padding, sides */
+  --spacing-button-y: 14px;      /* padding, top & bottom */
+  --spacing-button-roll: 52px;   /* hover: the label leaves this far up as the copy rises from this far below */
+  --spacing-button-stars-w: 800px; /* the starry picture behind the label on hover */
+  --spacing-button-stars-h: 324px;
+
+  /* home hero */
+  --spacing-hero-top: 120px;     /* hero padding, top (all widths) */
+  --spacing-hero-bottom: 60px;   /* hero padding, bottom: 36 / 60 / 60 */
+  --spacing-hero-gap: 36px;      /* between the title line and the wordmark */
+  --spacing-hero-title-x: 0px;   /* title line padding, sides: 12 / 12 / 0 */
+  --spacing-hero-title: 400px;   /* title line, widest: 500 / 500 / 400 */
+  --spacing-hero-sphere: 355px;  /* the sphere: 600 / 600 / 355 */
+  --spacing-hero-sphere-bottom: 100px; /* the sphere sits this far above the bottom of the hero */
+  --spacing-hero-shade-top: 74px;   /* the dark oval starts this far above the hero ... */
+  --spacing-hero-shade-h: 836px;    /* ... is this tall ... */
+  --spacing-hero-shade-w: 70%;      /* ... and this wide */
+  --spacing-hero-glow-bottom: 214px; /* the blue glow reaches this far below the hero ... */
+  --spacing-hero-glow-h: 766px;       /* ... is this tall ... */
+  --spacing-hero-glow-x: 100px;       /* ... and overhangs each side by this much */
+  --spacing-hero-rise: 50px;          /* on load, the title and the sphere rise from this far below */
+  /* home about */
+  --spacing-about-y: 80px;       /* about padding, top & bottom: 120 / 100 / 80 */
+  --spacing-about-text: 500px;   /* the paragraph, widest: 800 / 700 / 500 */
+  /* sections */
+  --spacing-section-y: 80px;     /* section padding, top & bottom: 120 / 100 / 80 */
+
+  /* home how it works */
+  --spacing-steps-columns: 64px; /* desktop: between the empty left half (where the sphere sits) and the content */
+  --spacing-steps-blocks: 32px;  /* between the heading group and the steps: 42 / 42 / 32 */
+  --spacing-steps-heading: 24px; /* in the heading group: between the tag, the title block and the button */
+  --spacing-steps-text: 16px;    /* between the title and the subtitle */
+  --spacing-steps-title: 500px;  /* title, widest: 600 / 500 / 500 */
+  --spacing-steps-subtitle: 350px; /* subtitle, widest */
+  --spacing-steps-list: 24px;    /* between a step and the line under it: 16 / 16 / 24 */
+  --spacing-step-columns: 8px;   /* between a step's name and its text (tablet & desktop) */
+  --spacing-step-stack: 16px;    /* phones: between a step's name and its text */
+  --spacing-step-text: 400px;    /* a step's text, widest (its chips: 400 / 400 / 500) */
+  --spacing-step-chips: 500px;   /* phones: a step's chips, widest */
+  --spacing-icon-gap: 10px;      /* between an icon and its label */
+  --spacing-icon: 18px;          /* small line icons beside a label */
+
+  /* chips */
+  --spacing-chip-x: 16px;        /* chip padding, sides */
+  --spacing-chip-y: 10px;        /* chip padding, top & bottom */
+  --spacing-chips: 6px;          /* between chips */
+
+  /* home demo */
+  --spacing-demo-gap: 32px;      /* between the heading and the card; inside the card, between the menu bar and the window: 42 / 42 / 32 (Capabilities: between its heading and its content) */
+  --spacing-demo-heading: 500px; /* heading block, widest: 800 / 500 / 500 (the same centred heading in Capabilities) */
+  --spacing-demo-heading-gap: 16px; /* between the tag, the title and the subtitle */
+  --spacing-demo-title: 600px;   /* title, widest */
+  --spacing-demo-subtitle: 350px; /* subtitle, widest */
+  --spacing-demo-card-x: 12px;   /* card padding, sides: 16 / 24 / 12 */
+  --spacing-demo-card-top: 16px; /* card padding, top: 16 / 24 / 16 */
+  --spacing-demo-card-bottom: 32px; /* card padding, bottom: 42 / 42 / 32 */
+  --spacing-demo-shade-top: 134px; /* the dark oval starts this far above the card */
+
+  /* app window mockup (small interface pictures built from text) */
+  --spacing-window: 700px;       /* window width (phones keep it and let the card crop it) */
+  --spacing-window-bar: 40px;    /* title bar height */
+  --spacing-window-body: 493px;  /* window body height */
+  --spacing-window-sidebar: 160px; /* sidebar width */
+  --spacing-window-pad: 16px;    /* sidebar and content padding; title bar sides; sidebar groups */
+  --spacing-window-dot: 10px;    /* the three window dots ... */
+  --spacing-window-dots: 6px;    /* ... and between them */
+  --spacing-ui-xs: 2px;          /* mockup: app name to version */
+  --spacing-ui-s: 4px;           /* mockup: icon to label in small headings; answer to the next bubble */
+  --spacing-ui-data: 6px;        /* mockup: around the data block in an answer */
+  --spacing-ui-m: 8px;           /* mockup: list item padding and gaps */
+  --spacing-ui-l: 10px;          /* mockup: menu bar icons; a level's label to its bar */
+  --spacing-ui-sidebar: 11px;    /* mockup: sidebar groups */
+  --spacing-ui-xl: 12px;         /* mockup: bubble padding, chat gaps, menu bar words */
+  --spacing-ui-blocks: 18px;     /* mockup: app name, chat and input */
+  --spacing-ui-icon: 12px;       /* mockup icons */
+  --spacing-ui-icon-sm: 10px;    /* mockup icons in the input */
+  --spacing-ui-icon-xs: 11px;    /* mockup icon beside the data title */
+  --spacing-ui-send: 20px;       /* mockup send button */
+  --spacing-ui-level: 5px;       /* mockup level bar thickness */
+  --spacing-ui-ask: 220px;       /* mockup: the visitor's question, widest */
+  --spacing-ui-answer: 290px;    /* mockup: the answer, widest */
+  --spacing-ui-offer: 210px;     /* mockup: the follow-up offer, widest */
+  --spacing-ui-note: 250px;      /* mockup: the note under the input, widest */
+  --spacing-reveal-rise: 40px;   /* chat bubbles rise this far as they come in */
+
+  /* home features: three blocks, each a text column beside a card with a small app picture */
+  --spacing-features-blocks: 100px; /* between the three blocks (all widths) */
+  --spacing-feature-gap: 32px;    /* between the text column and the card: 32 / 42 / 100 */
+  --spacing-feature-text: 32px;   /* text column: between the heading group and the list: 32 / 42 / 24 (desktop: pushed apart to the card's height) */
+  --spacing-feature-text-bottom: 6px; /* text column padding, bottom */
+  --spacing-feature-heading: 16px; /* between the tag, the title and the subtitle */
+  --spacing-feature-title: 500px; /* title, widest */
+  --spacing-feature-subtitle: 350px; /* subtitle and list texts, widest */
+  --spacing-feature-items: 24px;  /* between list items */
+  --spacing-feature-item: 12px;   /* a list item: between its icon box and its texts */
+  --spacing-feature-item-text: 6px; /* between an item's name and its line */
+  --spacing-feature-icon-w: 42px; /* an item's icon box ... */
+  --spacing-feature-icon-h: 41px;
+  --spacing-feature-icon: 20px;   /* ... and the icon in it */
+  --spacing-feature-card: 480px;  /* card height on tablets (phones: as tall as its picture; desktop: --aspect-feature-card) */
+  --spacing-feature-card-pad: 16px; /* card padding (the alerts picture touches the bottom edge) */
+  /* overview picture */
+  --spacing-overview: 350px;      /* picture, widest */
+  --spacing-overview-x: 24px;     /* text padding, sides and top ... */
+  --spacing-overview-bottom: 42px; /* ... and bottom */
+  --spacing-overview-groups: 16px; /* between the title group and the figures */
+  --spacing-overview-stat: 16px;  /* a figure card's padding */
+  --spacing-overview-cards: 6px;  /* between the figure cards and the strip */
+  --spacing-overview-stats: 20px; /* inside a figure card: between the two figures and the line between them */
+  --spacing-overview-strip: 24px; /* the striped strip under the figures, height */
+  --spacing-hatch: 6px;           /* striped strip: one stripe every this much ... */
+  --spacing-hatch-step: 8.485px;  /* ... which is this much sideways (6 × √2): the stripes slide this far each loop */
+  /* team picture */
+  --spacing-team: 350px;          /* picture width: 350 at most on phones, 360 from tablet up */
+  --spacing-team-pad: 24px;       /* picture padding, sides and top (bottom: --spacing-overview-bottom) ... */
+  --spacing-team-avatar: 40px;    /* the photo */
+  --spacing-team-avatar-h: 39px;
+  --spacing-team-button: 32px;    /* the "+" box and the round icon wells */
+  --spacing-team-plus: 20px;      /* the "+" */
+  --spacing-team-rows: 18px;      /* between the two detail rows */
+  --spacing-menu: 140px;          /* the small pop-up menu: width ... */
+  --spacing-menu-top: 113px;      /* ... its top inside the picture ... */
+  --spacing-menu-right: 32px;     /* ... and its right edge: 32 / 64 / 64 */
+  --spacing-menu-icon: 14px;      /* menu icons */
+  --spacing-cursor-w: 16px;       /* the pointer over the menu: size ... */
+  --spacing-cursor-h: 21px;
+  --spacing-cursor-top: 40px;     /* ... and place inside the menu */
+  --spacing-cursor-left: 92px;
+  --spacing-cursor-rays: 8px;     /* room around the pointer for its click rays */
+  --spacing-cursor-box-w: 24px;   /* the pointer with its rays: size */
+  --spacing-cursor-box-h: 29px;
+  /* alerts picture */
+  --spacing-alerts: 330px;        /* picture width (widest) ... */
+  --spacing-alerts-h: 400px;      /* ... and height */
+  --spacing-alerts-title-top: 2px; /* "24/7 Monitoring" sits this far below the top */
+  --spacing-phone-h: 350px;       /* the phone's top, height */
+  --spacing-phone-edge: 4px;      /* its frame */
+  --spacing-phone-pad: 24px;
+  --spacing-notice-x: 20px;       /* the alert's padding, sides ... */
+  --spacing-notice-y: 16px;       /* ... top & bottom */
+  --spacing-notice-icon: 18px;    /* its icons */
+  --spacing-notice-drop: 24px;    /* the alert slides in from this far above */
+  --spacing-notice-text: 89%;     /* its text, widest */
+  --spacing-ticks: 16px;          /* the timeline ticks: between them ... */
+  --spacing-tick: 2px;            /* ... their thickness ... */
+  --spacing-tick-1: 14px;         /* ... and heights, from the ends to the middle one */
+  --spacing-tick-2: 16px;
+  --spacing-tick-3: 18px;
+  --spacing-tick-4: 20px;
+  --spacing-tick-5: 22px;
+  --spacing-tick-6: 24px;
+
+  /* home capabilities: a large sky card with an app picture, then a band of four capabilities */
+  --spacing-caps-content: 8px;    /* between the card and the band */
+  --spacing-caps-card: 16px;      /* card padding: 42 / 42 / 16 */
+  --spacing-caps-app: 500px;      /* the app picture: this wide on phones (cropped by the card), ... */
+  --spacing-caps-app-max: 900px;  /* ... fills the card up to this from tablet up ... */
+  --spacing-caps-app-h: 496px;    /* ... and is this tall */
+  --spacing-caps-sidebar: 160px;  /* its sidebar */
+  --spacing-caps-side-1: 100px;   /* the sidebar's striped blocks, top to bottom (the last one takes the rest) */
+  --spacing-caps-side-2: 229px;
+  --spacing-caps-main: 12px;      /* the main area's padding: 16 (bottom 12) from tablet up, 12 on phones */
+  --spacing-caps-main-bottom: 12px;
+  --spacing-caps-panel: 464px;    /* desktop: a small window at the right of the main area ... */
+  --spacing-caps-panel-h: 413px;
+  --spacing-caps-panel-right: 32px;
+  --spacing-caps-panel-pad: 14px; /* ... its striped blocks' side padding ... */
+  --spacing-caps-panel-gap: 10px; /* ... and the space between its parts */
+  --spacing-caps-panel-block: 100px; /* its top striped block (the second one: --spacing-caps-panel-block-2) */
+  --spacing-caps-panel-block-2: 239px;
+  --spacing-caps-icon: 20px;      /* the small window's "+" */
+  --spacing-caps-wall: 380px;     /* desktop: the word wall, widest (51.35% of the main area) ... */
+  --spacing-caps-wall-share: 51.35%;
+  --spacing-caps-wall-h: 360px;   /* ... this tall ... */
+  --spacing-caps-wall-left: 24px; /* ... this far from the left ... */
+  --spacing-caps-wall-bottom: 20px; /* ... and from the bottom (tablet & phone: it fills the main area) */
+  --spacing-caps-wall-frame: 2px; /* the wall's frame padding ... */
+  --spacing-caps-wall-pad: 8px;   /* ... and its text padding ... */
+  --spacing-caps-wall-rows: 6px;  /* ... and the space between its lines */
+  --spacing-caps-fade: 210px;     /* the app picture darkens over this much at its bottom */
+  --spacing-caps-band: 32px;      /* the band's padding: 42 / 42 / 32 */
+  --spacing-caps-band-gap: 42px;  /* between capabilities */
+  --spacing-caps-item: 250px;     /* a capability, widest */
+  --spacing-caps-item-gap: 24px;  /* between its icon and its texts */
+  --spacing-caps-item-text: 8px;  /* between its name and its line */
+  --spacing-caps-item-line: 200px; /* its texts, widest */
+  --spacing-caps-item-icon: 24px;
+
+  /* home global stats: figures on both sides of a turning globe */
+  --spacing-stats-content: 42px;  /* between the heading and the figures, on every width */
+  --spacing-stats-gap: 42px;      /* between the columns (desktop & tablet: four equal columns, the globe takes the middle two) */
+  --spacing-stats-column: 64px;   /* between the figures in a column: 96 / 96 / 64 */
+  --spacing-stats-phone: 32px;    /* phones: between the figures and the globe */
+  --spacing-stat: 8px;            /* between a figure and its label */
+  --spacing-stat-text: 200px;     /* a figure and its label, widest */
+  --spacing-stats-bottom: 12px;   /* between the globe row and the live line; between the live line and the clock */
+  --spacing-stats-live: 6px;      /* between the live dot and its words */
+
+  /* home FAQ: questions that open one at a time, in a clear frame */
+  --spacing-faq-content: 42px;    /* between the heading and the frame, on every width */
+  --spacing-faq-title: 300px;     /* title, widest: 600 / 500 / 300 */
+  --spacing-faq: 700px;           /* the frame, widest */
+  --spacing-faq-pad: 16px;        /* the frame's padding and the gap inside it; a question's padding; the note's padding and gap */
+  --spacing-faq-divider: 10px;    /* between a question and the line under it */
+  --spacing-faq-question: 500px;  /* a question, widest */
+  --spacing-faq-icon-box: 32px;   /* the round box holding the + / − */
+  --spacing-faq-icon: 18px;       /* the + / − */
+  --spacing-faq-answer-gap: 10px; /* between an open question and its answer */
+  --spacing-faq-answer: 95%;      /* an answer, widest */
+  --spacing-faq-answer-from: 12px; /* an answer slides in from this far right */
+  --spacing-faq-note: 400px;      /* the note's lines, widest */
+  --spacing-faq-note-gap: 6px;    /* between the note's question and its line */
+  --spacing-faq-underline: 2px;   /* the e-mail link: its underline sits this far below */
+
+  /* home CTA: a sky card with the heading, the button and a picture of the app's overview */
+  --spacing-cta-top: 64px;        /* the card's padding, top: 96 / 64 / 64 (sides and bottom: --spacing-window-pad) */
+  --spacing-cta-heading-gap: 24px; /* between the tag, the title and the button */
+  --spacing-cta-title: 300px;     /* title, widest: 600 / 500 / 300 */
+  --spacing-cta-window-h: 470px;  /* the app picture, height (width --spacing-window; phones keep it and crop it) */
+  --spacing-cta-main: 12px;       /* the picture's main area: padding at the bottom; between the title and the figures */
+  --spacing-cta-cards: 6px;       /* between the figure cards, and between them and the chart */
+  --spacing-cta-chart-h: 283px;   /* the chart card, height */
+  --spacing-cta-chart-gap: 21px;  /* inside the chart card: between its heading and the chart */
+  --spacing-cta-plot-h: 175px;    /* the chart with its month labels, height */
+  --spacing-cta-axis: 28px;       /* the percentage labels' column, width */
+  --spacing-cta-months: 48px;     /* between the month labels */
+  --spacing-cta-range-x: 10px;    /* the 1D / 1M / 1Y buttons: padding, sides (top & bottom: --spacing-ui-s) */
+
+  /* footer (every page): contact, link columns, the big wordmark, the bottom line, over its own sky */
+  --spacing-footer-top: 80px;     /* padding, top: 120 / 100 / 80 */
+  --spacing-footer-x: 20px;       /* padding, sides and bottom: 40 / 30 / 20 */
+  --spacing-footer-parts: 64px;   /* between the links part, the wordmark and the bottom line: 100 / 80 / 64 */
+  --spacing-footer-details: 48px; /* between the contact and the links: 32 (side by side) / 42 / 48 */
+  --spacing-footer-contact: 32px; /* between the contact text and the Contact Us link */
+  --spacing-footer-text: 12px;    /* between a title and its text or list */
+  --spacing-footer-intro: 200px;  /* the contact line, widest */
+  --spacing-footer-cols-y: 42px;  /* between rows of link columns (phones: two columns): 24 / 24 / 42 */
+  --spacing-footer-cols-x: 24px;  /* between link columns */
+  --spacing-footer-links: 14px;   /* between links in a column */
+  --spacing-footer-arrow: 20px;   /* the Contact Us arrow's box ... */
+  --spacing-footer-arrow-icon: 12px; /* ... and the arrow in it */
+  --spacing-footer-underline: 5px; /* the Contact Us line sits this far below its words */
+  --spacing-footer-bar: 20px;     /* the bottom line: padding on top */
+  --spacing-footer-bar-gap: 24px; /* phones: between the copyright and the credit */
+  --spacing-footer-avatar: 28px;  /* the author's photo */
+  --spacing-footer-credit: 6px;   /* between "Created by", the photo and the name */
+  --spacing-footer-glow-h: 537px; /* the blue glow: this tall, --spacing-hero-glow-bottom below the footer, overhanging --spacing-hero-glow-x */
+
+  /* short pages (waitlist, thanks): tag, title, line, then a form or social buttons, over the sphere and its own sky */
+  --spacing-sphere-page-top: 160px;    /* padding, top: 180 / 160 / 160 */
+  --spacing-sphere-page-bottom: 80px;  /* padding, bottom: 120 / 100 / 80 */
+  --spacing-sphere-page-gap: 48px;     /* between the content and the sphere: 64 / 58 / 48 */
+  --spacing-sphere-page-parts: 32px;   /* between the heading, the form and the people line */
+  --spacing-sphere-page-heading: 24px; /* between the tag and the title block */
+  --spacing-sphere-page-text: 16px;    /* between the title and its line */
+  --spacing-sphere-page-content: 800px; /* the content, at most */
+  --spacing-sphere-page-title: 400px;  /* the title, at most: 500 / 450 / 400 */
+  --spacing-sphere-page-line: 350px;   /* its line, at most */
+  --spacing-sphere-page-sphere: 316px; /* the sphere: 452 / 452 / 316 */
+  --spacing-form: 450px;            /* the form, at most */
+  --spacing-form-gap: 6px;          /* between the field and the button */
+  --spacing-field: 50px;            /* field and button height */
+  --spacing-field-x: 18px;          /* field padding, sides */
+  --spacing-submit: 123px;          /* button width */
+  --spacing-spinner: 20px;          /* the loading spinner ... */
+  --spacing-spinner-stroke: 2px;    /* ... and its ring */
+  --spacing-proof-gap: 8px;         /* between the faces and the words */
+  --spacing-proof-text-gap: 4px;    /* between the words */
+  --spacing-count-gap: 2px;         /* between the number and its "+" */
+  --spacing-count: 24px;            /* the number's line */
+  --spacing-avatar: 28px;           /* each face ... */
+  --spacing-avatars: 65px;          /* ... three of them overlap in this width */
+  --spacing-avatar-left: 0.5px;     /* the first face sits this far in from the left ... */
+  --spacing-avatar-right: 1px;      /* ... the last one this far in from the right */
+  --spacing-social: 42px;           /* thanks page: each social button ... */
+  --spacing-social-icon: 18px;      /* ... its icon ... */
+  --spacing-social-gap: 8px;        /* ... and between the buttons */
+  --spacing-not-found-title: 600px; /* 404 page: the title, at most */
+  --spacing-not-found-sphere: 316px; /* 404 page: the sphere: 374 / 374 / 316 */
+
+  /* legal pages: version and date, title, a thin line, the intro and the numbered sections */
+  --spacing-legal-top: 160px;       /* padding, top: 180 / 160 / 160 */
+  --spacing-legal-bottom: 80px;     /* padding, bottom: 120 / 100 / 80 */
+  --spacing-legal-content: 700px;   /* the text column */
+  --spacing-legal-title: 600px;     /* the title, at most */
+  --spacing-legal-parts: 32px;      /* between the heading, the line and the text: 42 / 42 / 32 */
+  --spacing-legal-heading: 16px;    /* between the version line and the title */
+  --spacing-legal-meta: 10px;       /* between the version, the dot and the date */
+  --spacing-legal-dot: 5px;         /* the dot */
+  --spacing-legal-intro: 42px;      /* between the intro and the sections */
+  --spacing-legal-section: 40px;    /* above each section title but the first */
+  --spacing-legal-paragraph: 20px;  /* above each paragraph */
+  --spacing-legal-list: 8px;        /* above each list */
+  --spacing-legal-bullet: 22.7px;   /* a list item's text sits this far in; its bullet at the left edge */
+
+  --spacing-scroll-space: 50vh;       /* empty scroll room between hero, about and how it works, where the scene changes */
+
+  /* ---------- Radii ---------- */
+  --radius-*: initial;
+  --radius-full: 9999px;
+  --radius-chip: 8px;            /* chips */
+  --radius-card: 16px;           /* large cards */
+  --radius-field: 64px;          /* waitlist e-mail field */
+  --radius-social: 8px;          /* thanks page: social buttons */
+  --radius-window: 12px;         /* app window mockup; its input and offer bubbles */
+  --radius-ui: 8px;              /* mockup chat bubbles */
+  --radius-ui-item: 6px;         /* mockup sidebar items */
+  --radius-ui-sm: 4px;           /* mockup selected sidebar item */
+  --radius-caps-block: 6px;      /* striped blocks and the word wall in the capabilities picture */
+  --radius-notice: 18px;         /* the phone alert */
+  --radius-phone: 42px;          /* the phone's top corners */
+
+  /* ---------- Aspect ratios ---------- */
+  --aspect-feature-card: 1.24286;  /* feature cards on desktop: width ÷ height */
+  --aspect-globe: 0.8836;          /* the globe's box: width ÷ height */
+
+  /* ---------- Blur ---------- */
+  --blur-*: initial;
+  --blur-nav: 5px;               /* behind the navigation bar */
+  --blur-button: 8px;            /* behind glass buttons */
+  --blur-button-label: 5px;      /* the button label blurs as it rolls away */
+  --blur-hero-shade: 100px;      /* the dark oval over the top of the hero */
+  --blur-reveal: 1px;            /* a word that is still turning white is this soft */
+  --blur-feature-icon: 5px;      /* behind a feature item's icon box */
+  --blur-footer-glow: 48px;      /* the footer's blue glow */
+  --blur-faq: 8px;               /* behind the FAQ frame */
+
+  /* ---------- Shadows ---------- */
+  --shadow-*: initial;
+  --shadow-button: 0 0 20px -5px var(--color-button-glow-off), 0 1px 4px 0 var(--color-button-drop);
+  --shadow-menu: 0 0.6px 1.8px -0.58px var(--color-menu-shadow-1), 0 2.29px 6.87px -1.17px var(--color-menu-shadow-2), 0 10px 30px -1.75px var(--color-menu-shadow-3); /* the pop-up menu in the team picture */
+  --shadow-button-hover: 0 0 20px -3px var(--color-button-glow), 0 1px 4px 0 var(--color-button-drop-hover);
+
+  /* ---------- Motion ---------- */
+  --ease-*: initial;
+  --ease-soft: cubic-bezier(0.44, 0, 0.56, 1);     /* the sphere fades in */
+  --ease-count: cubic-bezier(0.25, 0.1, 0.35, 1);  /* waitlist people number counts up */
+  --ease-page: cubic-bezier(0.27, 0, 0.51, 1);     /* page change: the new page wipes in */
+  --ease-pulse: cubic-bezier(0.12, 0.23, 0.5, 1);  /* the live dot's ring */
+  /* Springs, written out as curves. Each one's own length is in the matching --motion-* below. */
+  /* spring "1.6 s, bounce 0.1": hero title rises in */
+  --ease-spring-title: linear(0, 0.0223, 0.0741, 0.144, 0.2237, 0.307, 0.3897, 0.4689, 0.5427, 0.61, 0.6705, 0.724, 0.7707, 0.8112, 0.8457, 0.8751, 0.8997, 0.9202, 0.9372, 0.9511, 0.9624, 0.9715, 0.9787, 0.9845, 0.989, 0.9924, 0.9951, 0.9971, 0.9985, 0.9996, 1.0003, 1.0008, 1.0011, 1.0013, 1.0013, 1.0013, 1.0013, 1.0012, 1.0011, 1.001, 1);
+  /* spring "stiffness 200, damping 40": the navigation bar slides in on load */
+  --ease-spring-nav-in: linear(0, 0.0779, 0.2037, 0.3281, 0.4381, 0.5316, 0.6101, 0.6756, 0.7302, 0.7755, 0.8133, 0.8447, 0.8708, 0.8926, 0.9107, 0.9257, 0.9382, 0.9486, 0.9572, 0.9644, 0.9704, 0.9754, 0.9795, 0.983, 0.9858, 0.9882, 0.9902, 0.9919, 0.9932, 0.9944, 0.9953, 0.9961, 0.9968, 0.9973, 0.9978, 0.9981, 0.9984, 0.9987, 0.9989, 0.9991, 1);
+  /* spring "stiffness 400, damping 40": the navigation bar hides and comes back */
+  --ease-spring-nav-hide: linear(0, 0.0417, 0.119, 0.2253, 0.3236, 0.4182, 0.5157, 0.5925, 0.6674, 0.7241, 0.7722, 0.8173, 0.8504, 0.8779, 0.9031, 0.9213, 0.9362, 0.9497, 0.9594, 0.9681, 0.9743, 0.9793, 0.9838, 0.987, 0.9895, 0.9918, 0.9934, 0.9949, 0.9959, 0.9967, 0.9974, 0.998, 0.9984, 0.9987, 0.999, 0.9992, 0.9994, 0.9995, 0.9996, 0.9997, 1);
+  /* spring "stiffness 500, damping 60": button hover */
+  --ease-spring-link: linear(0, 0.0667, 0.1877, 0.3101, 0.4194, 0.5132, 0.5923, 0.6588, 0.7145, 0.7611, 0.8001, 0.8327, 0.8601, 0.8829, 0.902, 0.918, 0.9314, 0.9426, 0.952, 0.9598, 0.9664, 0.9719, 0.9765, 0.9803, 0.9835, 0.9862, 0.9885, 0.9904, 0.9919, 0.9932, 0.9943, 0.9953, 0.996, 0.9967, 0.9972, 0.9977, 0.9981, 0.9984, 0.9986, 0.9989, 1);
+  --ease-spring-faq: linear(0, 0.0203, 0.0723, 0.1448, 0.2292, 0.3188, 0.4086, 0.4951, 0.576, 0.6498, 0.7157, 0.7735, 0.8232, 0.8654, 0.9005, 0.9293, 0.9525, 0.9708, 0.9849, 0.9956, 1.0033, 1.0087, 1.0122, 1.0142, 1.015, 1.0151, 1.0146, 1.0136, 1.0124, 1.0111, 1.0097, 1.0084, 1.0071, 1.0059, 1.0049, 1.0039, 1.0031, 1.0024, 1.0018, 1.0013, 1);
+  --ease-spring-button: linear(0, 0.0757, 0.2057, 0.3255, 0.4418, 0.5327, 0.6159, 0.6793, 0.7367, 0.7803, 0.8197, 0.852, 0.8765, 0.8987, 0.9154, 0.9306, 0.9421, 0.9525, 0.9603, 0.9675, 0.9733, 0.9777, 0.9817, 0.9847, 0.9875, 0.9895, 0.9914, 0.9928, 0.9941, 0.9951, 0.996, 0.9967, 0.9972, 0.9977, 0.9981, 0.9985, 0.9987, 0.9989, 0.9991, 0.9993, 1);
+}
+
+/*
+ * ---------- Text styles (same names as the design) ----------
+ * Sizes: phone first, then md (tablet) and lg (desktop).
+ * Styles without a size step keep one size everywhere.
+ * Where the design leaves line height unset, it is 1.2; where it leaves the size unset, it is 16px;
+ * where it leaves the font unset, it is Inter Regular.
+ * Inter uses its alternate glyphs cv06 and cv11 everywhere; headings add ss01.
+ */
+
+/* Heading 1 — page title (h1) */
+@utility type-h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 46px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+  @variant md { font-size: 50px; }
+  @variant lg { font-size: 54px; }
+}
+/* Heading 1 Home — the line above the wordmark in the home hero (h1) */
+@utility type-h1-home {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-feature-settings: "ss01", "cv11", "cv06";
+  color: var(--color-text-secondary);
+}
+/* About — the large light statement on the home page that turns white word by word */
+@utility type-about {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-feature-settings: "cv11", "cv06", "ss01", "ss03";
+  color: var(--color-text-primary);
+  @variant md { font-size: 32px; }
+  @variant lg { font-size: 37px; }
+}
+/* Heading 2 — section headings (h2) */
+@utility type-h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-feature-settings: "ss01", "cv11", "cv06";
+  color: var(--color-text-primary);
+  @variant md { font-size: 40px; }
+  @variant lg { font-size: 42px; }
+}
+/* Heading 3 */
+@utility type-h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-feature-settings: "ss01", "cv11", "cv06";
+  color: var(--color-text-primary);
+  @variant md { font-size: 32px; }
+  @variant lg { font-size: 34px; }
+}
+/* Heading 4 */
+@utility type-h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-feature-settings: "ss01", "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* Heading 5 */
+@utility type-h5 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-feature-settings: "ss01", "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* Heading 6 */
+@utility type-h6 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-feature-settings: "ss01", "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* XXL — large figures and lead lines */
+@utility type-xxl {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.3;
+  letter-spacing: -0.04em;
+  font-feature-settings: "ss01", "cv06", "cv11";
+  color: var(--color-text-primary);
+}
+/* Tag — small uppercase labels above headings */
+@utility type-tag {
+  font-family: var(--font-tag);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+/* Medium — the "Atmos" wordmark, small size */
+@utility type-logo {
+  font-family: var(--font-logo);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-kerning: none; /* letters evenly spaced */
+  color: var(--color-text-primary);
+}
+/* Small — the "Atmos" wordmark, smallest size */
+@utility type-logo-sm {
+  font-family: var(--font-logo);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-kerning: none; /* letters evenly spaced */
+  color: var(--color-text-primary);
+}
+/* M Bold */
+@utility type-m-bold {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: -0.03em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* M — lead text */
+@utility type-m {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: -0.03em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* S Bold */
+@utility type-s-bold {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* S — body text */
+@utility type-s {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* XS Bold */
+@utility type-xs-bold {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* XS — small text */
+@utility type-xs {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* XXS — captions */
+@utility type-xxs {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* XXXS Bold */
+@utility type-xxxs-bold {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* Clock — the live date and time in the navigation (Inter Medium 14, one line) */
+@utility type-clock {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-accent);
+}
+/* Field — what the visitor types into the waitlist field */
+@utility type-field {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.2;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* Count — the number of people on the waitlist */
+@utility type-count {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-secondary);
+}
+/* Clock, large — the live clock under the globe (Inter Medium 16, accent) */
+@utility type-clock-lg {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-accent);
+}
+/* XXXS — the smallest labels in interface mockups */
+@utility type-xxxs {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* Micro — the tiniest note in interface mockups (8px) */
+@utility type-micro {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 8px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-feature-settings: "cv11", "cv06";
+  color: var(--color-text-primary);
+}
+/* Wall — the scrambling characters in the capabilities picture (monospaced) */
+@utility type-wall {
+  font-family: var(--font-tag);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--color-text-placeholder);
+}
+
+/*
+ * ---------- Motion and effect values (not Tailwind classes; read with var() or by the effects' code) ----------
+ */
+:root {
+  --motion-scroll-lerp: 0.1;          /* smooth wheel scrolling: share of the distance covered each frame (intensity 10) */
+  --motion-page: 0.4s;                /* page change: the new page wipes in from the bottom, with --ease-page */
+
+  /* navigation */
+  --motion-nav-in: 1.27s;             /* on load the bar slides down from --motion-nav-in-from, with --ease-spring-nav-in ... */
+  --motion-nav-in-from: -100px;
+  --motion-nav-in-delay: 0.1s;        /* ... after this */
+  --motion-nav-hide: 0.56s;           /* scrolling down hides the bar (up --motion-nav-hide-to, fading out); scrolling up brings it back, with --ease-spring-nav-hide */
+  --motion-nav-hide-to: -80px;
+  --motion-pulse: 4.5s;               /* the live dot's ring: grows and brightens, fades, shrinks back (each 1 s, then a 0.5 s rest), round and round */
+  --motion-pulse-ring-glow: 0.3;      /* the ring at its brightest */
+
+  /* glass button */
+  --motion-link: 1s;                  /* footer links on hover: turn white; Contact Us and the author's name also grow an accent line across (with --ease-spring-link) */
+  --motion-count: 1.5s;               /* waitlist: the people number counts up once it comes into view (--ease-count) */
+  --motion-spinner: 1s;               /* waitlist: one turn of the loading spinner */
+  --motion-social: 0.4s;              /* thanks page: a social button fills white on hover (--ease-soft) */
+  --motion-faq: 0.95s;                /* a question opens or closes: the answer grows and fades in from the right, the + turns into − (with --ease-spring-faq) */
+  --motion-button: 0.77s;             /* hover: outline, glow, label roll and starry picture, with --ease-spring-button */
+  --motion-button-follow: 0.12;       /* the starry picture follows the pointer: share of the distance covered each frame */
+
+  /* home hero */
+  --motion-hero-title: 1.6s;          /* on load the title rises --spacing-hero-rise and fades in, with --ease-spring-title ... */
+  --motion-hero-title-delay: 0.1s;    /* ... after this */
+  --motion-hero-sphere-in: 0.4s;      /* on load the sphere rises --spacing-hero-rise and fades in, with --ease-soft ... */
+  --motion-hero-sphere-in-delay: 0.1s; /* ... after this */
+
+  /* home hero: painted layers */
+  --hero-glow: linear-gradient(180deg, var(--color-hero-glow-1) 0%, var(--color-hero-glow-2) 25.43%, var(--color-hero-glow-3) 40.69%, var(--color-hero-glow-4) 54.32%, var(--color-hero-glow-5) 61.85%, var(--color-hero-glow-6) 70.72%, var(--color-hero-glow-7) 82.33%);
+  --hero-shade: linear-gradient(180deg, var(--color-hero-shade-top) 39.29%, var(--color-hero-shade-bottom) 100%);
+  --hero-wordmark: linear-gradient(0deg, var(--color-hero-wordmark-from) 0.09%, var(--color-hero-wordmark-to) 100%);
+  --hero-fade: linear-gradient(0deg, transparent 0%, black 100%); /* stars and sphere fade out towards the bottom */
+  --hero-wordmark-fit: 0.2143;        /* the wordmark's size before it is measured: this × its width (0.2245 / 0.2245 / 0.2143) */
+  --hero-wordmark-share: 0.943;       /* the wordmark takes this share of the width: 0.99 / 1 / 0.943 */
+  --hero-wordmark-max: 254px;         /* ... and never grows past this size */
+  --hero-wordmark-leading: 0.7;       /* the wordmark's line height */
+
+  /* word reveal (home about): words turn from --color-text-placeholder to white one after another, left to right,
+     while the paragraph's top moves from --reveal-from to --reveal-to of the screen height (from the top),
+     following the scroll on a spring (--reveal-spring: stiffness, damping) */
+  --reveal-from: 0.9;
+  --reveal-to: 0.25;
+  --reveal-spring: 200 20;
+  --reveal-word-gap: 0.3em;           /* space after each word */
+  --reveal-line-gap: 0.2em;           /* extra space under each line */
+
+  /* home demo */
+  --demo-glow: linear-gradient(180deg, var(--color-hero-glow-1) 0%, var(--color-hero-glow-2) 25.43%, var(--color-hero-glow-3) 40.69%, var(--color-hero-glow-4) 54.32%, var(--color-hero-glow-5) 61.85%, var(--color-hero-glow-6) 100%); /* blue glow over the card, light at the bottom */
+  --footer-glow: linear-gradient(180deg, var(--color-hero-glow-1) 0%, var(--color-hero-glow-2) 25%, var(--color-footer-glow-3) 43%, var(--color-hero-glow-4) 53%, var(--color-footer-glow-5) 60%, var(--color-footer-glow-6) 66%, var(--color-footer-glow-7) 79%); /* the footer's blue glow, light at the bottom */
+  --footer-wordmark: linear-gradient(0deg, transparent 0.09%, var(--color-accent) 100%); /* the footer's big wordmark: accent, fading out at the bottom */
+  --footer-wordmark-fit: 0.2125;      /* the wordmark's size before it is measured: this × its width */
+  --footer-wordmark-share: 1;         /* ... and it spans the full width */
+  --cta-fade: linear-gradient(0deg, transparent 0%, black 78%); /* the CTA's app picture fades out at its bottom */
+  --window-fade: linear-gradient(0deg, transparent 0%, black 27%); /* the window mockup fades out at its bottom */
+  --demo-window-dim: 0.8;
+  /* home features */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); /* still film grain over the card skies (made in the browser, no file) */
+  --grain-strength: 0.1;              /* ... seen this strongly */
+  --overview-fade: linear-gradient(0deg, transparent 5%, black 54%);   /* the pictures fade out at their bottom: overview ... */
+  --team-fade: linear-gradient(0deg, transparent 4%, black 42%);       /* ... team ... */
+  --alerts-fade: linear-gradient(0deg, transparent 0%, black 37%);     /* ... alerts */
+  /* home features: live loops in the pictures (only on screen; none with reduce motion) */
+  --motion-figures: 2.6s;             /* overview: every this long one of the changing figures rolls to its next reading ... */
+  --motion-roll: 0.5s;                /* ... rolling up in this long */
+  --motion-hatch: 1.4s;               /* overview: the stripes slide one stripe sideways in this long, without end */
+  --motion-menu-step: 2.2s;           /* team: the pointer moves to the next menu item every this long ... */
+  --motion-cursor: 0.6s;              /* ... gliding there in this long (with --ease-soft) ... */
+  --motion-click: 0.45s;              /* ... then clicks: presses in to --cursor-press with rays flashing out */
+  --cursor-press: 0.85;
+  --motion-notice: 7s;                /* alerts: the alert slides in, stays, slides away and comes back, once every this long */
+  --motion-ticks: 2s;                 /* alerts: a wave runs across the ticks once every this long ... */
+  --motion-tick-step: 0.07s;          /* ... reaching each next tick this much later ... */
+  --tick-rise: 1.6;                   /* ... and making each this many times taller for a moment */
+  /* home capabilities: the word wall. Its lines fill in one after another from the top, each scrambling through random
+     characters for --motion-wall-line before it settles (the climate words in accent, the rest blank); it holds,
+     clears the same way, rests, and starts again with the words in new places. Only on screen; still with reduce motion. */
+  --motion-wall-line: 1s;
+  --motion-wall-step: 0.1s;           /* each next line starts this much later */
+  --motion-wall-hold: 3.5s;           /* the words stay this long */
+  --motion-wall-rest: 1s;             /* the wall stays empty this long */
+  --motion-wall-fps: 20;              /* random characters change this many times a second */
+  --caps-fade: linear-gradient(180deg, transparent 0%, var(--color-page) 100%); /* the app picture darkens at its bottom */
+  /* the globe (home global stats): an orthographic globe drawn on one 2D canvas */
+  --globe-lat: 22;                    /* the latitude at its centre (tilted to show the north) */
+  --globe-lon: 20;                    /* the longitude at its centre when it starts (Europe and Africa) */
+  --globe-speed: 9;                   /* it turns like the Earth, this many degrees a second (still with reduce motion) */
+  --globe-scale: 0.95;                /* its diameter, as a share of the box's shorter side */
+  --globe-grid: 15;                   /* a meridian and a parallel every this many degrees (--color-accent-40) */
+  --globe-dot: 1.2;                   /* land dots: size in pixels (--color-accent) */
+  --globe-line: 0.5;                  /* coastlines (--color-accent) and grid lines: thickness in pixels */
+  --globe-marker: 13;                 /* the glow around a city marker: radius in pixels */
+  --globe-phone-dots: 0.5;            /* phones draw this share of the land dots */
+  --globe-mask: radial-gradient(94% 108% at 40.2% 36.9%, black 13.46%, black 38.4%, rgb(0 0 0 / 0.15) 57%, rgb(0 0 0 / 0.25) 69.84%, black 82.48%), linear-gradient(31deg, rgb(0 0 0 / 0.1) 10%, black 79%); /* the globe's soft, uneven fade (both together) */
+  --hatch: repeating-linear-gradient(-45deg, var(--color-white-6) 0 1px, transparent 1px var(--spacing-hatch)); /* the striped strip */             /* phones: the window mockup is a little see-through (1 from tablet up) */
+
+  /* reveal: parts that rise in each time they come on screen */
+  --motion-reveal: 0.8s;              /* with --ease-soft, from --spacing-reveal-rise lower and transparent */
+  --motion-reveal-step: 0.2s;         /* each next part waits this much longer */
+  --motion-page-duration: 0.4s;       /* page change: the new page wipes in from the bottom, with --ease-page */
+  --ease-page: cubic-bezier(0.27, 0, 0.51, 1); /* page change: the new page wipes in */
+
+  /* the particle sphere */
+  --sphere-points: 500;               /* how many points */
+  --sphere-point-size: 2.4;           /* a point's size in pixels (front points; back points are smaller) */
+  --sphere-turn: 0.12;                /* turning speed (turns about its upright axis, clockwise seen from above), radians a second */
+  --sphere-push-radius: 150;          /* the pointer pushes points away within this many pixels ... */
+  --sphere-push: 1;                   /* ... this strongly ... */
+  --sphere-click: 5;                  /* ... and a click pushes this many times harder */
+  --sphere-cursor: 1;                 /* 1 = points react to the pointer; 0 = they don't (phones) */
+
+  /* the stars behind the whole home page */
+  --stars-density: 0.0003;            /* stars per square pixel of screen */
+  --stars-size-min: 0.5;              /* a star's radius, pixels, smallest ... */
+  --stars-size-max: 1.5;              /* ... and largest */
+  --stars-twinkle: 0.3;               /* how fast stars twinkle */
+  --stars-drift: 0.3;                 /* how fast they drift, pixels a frame */
+
+  /*
+   * Scroll steps: how the hero's layers change as the page scrolls.
+   * Each step: the id of a part of the page, then the values the layer reaches as that part scrolls through the
+   * screen (from its top entering at the bottom of the screen to its bottom reaching the bottom of the screen).
+   * Values: opacity(), x(), y(), scale(), rotate(), skewY(). Steps are separated by "|".
+   * Each step lists only what differs from the start (opacity 1, no move, scale 1, no turn): anything not listed
+   * goes back to its start value. A step whose part is not on the page is skipped.
+   * "smooth" values: the layer follows its steps on a spring (stiffness, damping) instead of exactly.
+   */
+  --scroll-hero-title: "intro-space opacity(0) scale(0.9)";
+  --scroll-hero-glow: "about y(100px)";
+  --scroll-hero-sphere: "about scale(0.8) | how-it-works scale(0.5) | demo opacity(0) | features opacity(0) scale(0)";
+  --scroll-hero-sphere-smooth: 197 60;
+  --scroll-hero-stars: "intro-space scale(1.3) rotate(6deg) | about scale(1.6) rotate(16deg) | about-space scale(2.2) rotate(32deg) | how-it-works scale(3) rotate(42deg) | steps-space scale(3) rotate(80deg) skewY(40deg) | demo scale(3.9) rotate(100deg) | features scale(1.5) | capabilities scale(1.5) rotate(-16deg) | global-stats scale(1.8) rotate(-30deg) | faq scale(1.5) rotate(-9deg)";
+  --scroll-hero-stars-smooth: 118 60;
+}
+
+@media (width >= 810px) {
+  :root {
+    --spacing-stats-column: 96px;
+    --spacing-faq-title: 500px;
+    --spacing-footer-top: 100px;
+    --spacing-sphere-page-top: 160px;
+    --spacing-legal-bottom: 100px;
+    --spacing-legal-parts: 42px;
+    --spacing-sphere-page-bottom: 100px;
+    --spacing-sphere-page-gap: 58px;
+    --spacing-sphere-page-title: 450px;
+    --spacing-sphere-page-sphere: 452px;
+    --spacing-not-found-sphere: 374px;
+    --spacing-footer-x: 30px;
+    --spacing-footer-parts: 80px;
+    --spacing-footer-details: 42px;
+    --spacing-footer-cols-y: 24px;
+    --spacing-cta-title: 500px;
+    --spacing-caps-card: 42px;
+    --spacing-caps-main: 16px;
+    --spacing-caps-band: 42px;
+    --spacing-feature-gap: 42px;
+    --spacing-feature-text: 42px;
+    --spacing-team: 360px;
+    --spacing-menu-right: 64px;
+    --spacing-demo-gap: 42px;
+    --spacing-demo-card-x: 24px;
+    --spacing-demo-card-top: 24px;
+    --spacing-demo-card-bottom: 42px;
+    --demo-window-dim: 1;
+    --spacing-section-y: 100px;
+    --spacing-steps-blocks: 42px;
+    --spacing-steps-list: 16px;
+    --spacing-step-chips: 400px;
+    --spacing-about-y: 100px;
+    --spacing-about-text: 700px;
+    --spacing-section-x: 30px;
+    --spacing-hero-title-x: 12px;
+    --spacing-hero-title: 500px;
+    --spacing-hero-sphere: 600px;
+    --hero-wordmark-fit: 0.2245;
+    --hero-wordmark-share: 1;
+  }
+}
+
+@media (width >= 1200px) {
+  :root {
+    --spacing-faq-title: 600px;
+    --spacing-footer-top: 120px;
+    --spacing-sphere-page-top: 180px;
+    --spacing-legal-top: 180px;
+    --spacing-legal-bottom: 120px;
+    --spacing-sphere-page-bottom: 120px;
+    --spacing-sphere-page-gap: 64px;
+    --spacing-sphere-page-title: 500px;
+    --spacing-footer-x: 40px;
+    --spacing-footer-parts: 100px;
+    --spacing-footer-details: 32px;
+    --spacing-cta-title: 600px;
+    --spacing-cta-top: 96px;
+    --spacing-feature-gap: 100px;
+    --spacing-feature-text: 24px;
+    --spacing-demo-heading: 800px;
+    --spacing-demo-card-x: 16px;
+    --spacing-demo-card-top: 16px;
+    --spacing-section-y: 120px;
+    --spacing-steps-title: 600px;
+    --spacing-about-y: 120px;
+    --spacing-about-text: 800px;
+    --spacing-section-x: 36px;
+    --spacing-hero-bottom: 36px;
+    --hero-wordmark-share: 0.99;
+    --scroll-hero-sphere: "about scale(0.8) | how-it-works x(-400px) | demo opacity(0) | features opacity(0) scale(0)";
+  }
+}
+
+/* Phones and touch screens: the sphere does not react to the pointer. */
+@media (width < 810px), (pointer: coarse) {
+  :root {
+    --sphere-cursor: 0;
+  }
+}

@@ -1,0 +1,11 @@
+/* The striped blocks and the dark fade at the bottom of the app picture. */
+.hatch {
+  background: var(--hatch), var(--color-page);
+}
+.fade {
+  background: var(--caps-fade);
+}
+.window {
+  mask-image: var(--window-fade);
+  -webkit-mask-image: var(--window-fade);
+}

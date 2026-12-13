@@ -1,0 +1,98 @@
+/* Glass button: see-through white over a blurred backdrop, a soft shadow under it. */
+.button {
+  backdrop-filter: blur(var(--blur-button));
+  -webkit-backdrop-filter: blur(var(--blur-button));
+  box-shadow: var(--shadow-button);
+  transition: box-shadow var(--motion-button) var(--ease-spring-button);
+}
+/* The thin outline: its own layer on top of everything inside (so the starry picture never covers it),
+   drawn inside the edge (takes no room). */
+.button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--spacing-hairline) var(--outline);
+  pointer-events: none;
+  transition: box-shadow var(--motion-button) var(--ease-spring-button);
+}
+.glass {
+  --outline: var(--color-white-12);
+  background-color: var(--color-white-4);
+  color: var(--color-white);
+}
+.white {
+  --outline: var(--color-white-24);
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+/* Glass button on hover: the outline brightens and a soft blue glow comes up. */
+.glass:hover {
+  --outline: var(--color-button-line-hover);
+  box-shadow: var(--shadow-button-hover);
+}
+/* White button on hover: the same soft outline, no glow; the label turns white over the stars. */
+.white:hover {
+  color: var(--color-white);
+}
+
+/* Form failed: red with a white label. */
+.white.error {
+  background-color: var(--color-error);
+  color: var(--color-white);
+}
+
+/* The starry picture: unseen until hover, centred on the button (then on the pointer). */
+.stars {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: var(--spacing-button-stars-w);
+  height: var(--spacing-button-stars-h);
+  margin-left: calc(var(--spacing-button-stars-w) / -2);
+  margin-top: calc(var(--spacing-button-stars-h) / -2);
+  background: url("/textures/button-stars.png") center / cover no-repeat;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--motion-button) var(--ease-spring-button);
+}
+.button:hover .stars {
+  opacity: 1;
+}
+
+/* Label roll: the label leaves upwards (blurring) as its copy rises from below into its place. */
+.roll {
+  position: relative;
+  display: grid;
+  white-space: nowrap;
+  color: inherit;
+  transition: color var(--motion-button) var(--ease-spring-button);
+}
+.label,
+.copy {
+  grid-area: 1 / 1;
+  transition:
+    translate var(--motion-button) var(--ease-spring-button),
+    filter var(--motion-button) var(--ease-spring-button);
+}
+.copy {
+  translate: 0 var(--spacing-button-roll);
+  filter: blur(var(--blur-button-label));
+}
+.button:hover .label {
+  translate: 0 calc(var(--spacing-button-roll) * -1);
+  filter: blur(var(--blur-button-label));
+}
+.button:hover .copy {
+  translate: 0 0;
+  filter: blur(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .label,
+  .copy,
+  .stars {
+    transition: none;
+  }
+}

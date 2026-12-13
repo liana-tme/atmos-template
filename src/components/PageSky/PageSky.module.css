@@ -1,0 +1,12 @@
+/* The page's sky: the blue glow rising from the bottom and the dark blurred oval over it. */
+.glow {
+  background: var(--hero-glow);
+}
+.shade {
+  background: var(--hero-shade);
+  filter: blur(var(--blur-hero-shade));
+}
+/* Stars (and the short pages' sphere) fade out towards their bottom. */
+.fade {
+  mask-image: var(--hero-fade);
+}

@@ -1,0 +1,58 @@
+/* 1. Blue glow from the bottom. */
+.glow {
+  background: var(--hero-glow);
+}
+
+/* 2. Dark blurred oval over the top. */
+.shade {
+  background: var(--hero-shade);
+  filter: blur(var(--blur-hero-shade));
+}
+
+/* 3 and 4. Stars and sphere fade out towards the bottom. */
+.stars,
+.fade {
+  mask-image: var(--hero-fade);
+  -webkit-mask-image: var(--hero-fade);
+}
+
+/* 4. The sphere rises in on load (inside its scroll-steps box, so the two never fight). */
+.sphereIn {
+  animation: rise-in var(--motion-hero-sphere-in) var(--ease-soft) var(--motion-hero-sphere-in-delay) backwards;
+}
+
+/* 5. Title and wordmark: brighten against the glow behind them; rise in on load. */
+.title {
+  mix-blend-mode: color-dodge;
+}
+.titleIn {
+  animation: rise-in var(--motion-hero-title) var(--ease-spring-title) var(--motion-hero-title-delay) backwards;
+}
+.wordmark {
+  --fit-estimate: var(--hero-wordmark-fit);
+  --fit-share: var(--hero-wordmark-share);
+  --fit-max: var(--hero-wordmark-max);
+  font-family: var(--font-logo);
+  font-weight: 400;
+  line-height: var(--hero-wordmark-leading);
+  letter-spacing: -0.03em;
+  font-kerning: none; /* letters evenly spaced, as in the design */
+  background: var(--hero-wordmark);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    translate: 0 var(--spacing-hero-rise);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sphereIn,
+  .titleIn {
+    animation: none;
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "images": {
+    "public/images/features/team-member.jpg": "05d1eec24281b7ba",
+    "public/images/waitlist/face-1.jpg": "4a0006c3faf83162",
+    "public/images/waitlist/face-2.jpg": "3cee58a80e42f7bf",
+    "public/images/waitlist/face-3.jpg": "0a181ae58bfd4a3e",
+    "src/app/opengraph-image.jpg": "e08d4e389fd21145"
+  },
+  "videos": {},
+  "docs": {
+    "src/sections/legal/pages/privacy-policy.ts": "54b79d04865beb7f",
+    "src/sections/legal/pages/terms-of-service.ts": "1fc0207ca3004753"
+  },
+  "texts": [
+    {
+      "file": "src/sections/about/content.ts",
+      "text": "Atmos is a unified system for global infrastructure. We connect climate, emissions, energy, and regional data into one evolving layer that reflects how systems behave in real time."
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Core Capabilities"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Everything you need to manage your climate data"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Monitor, analyze and respond across your entire infrastructure in real time"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Climate"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Signals"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Patterns"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Data"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Insights"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Systems"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Emissions"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Forecast"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Analysis"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Models"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Trends"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Monitoring"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Energy"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Environment"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Prediction"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Intelligence"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Connect all sources"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Sync data from multiple systems"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Understand patterns"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Turn raw data into clear, useful insights"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Monitor in real time"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Track changes across all systems"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Get instant alerts"
+    },
+    {
+      "file": "src/sections/capabilities/content.ts",
+      "text": "Respond to issues without delay"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Get Started"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Start exploring global climate data today"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Join waitlist"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Overview"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Live Data"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Analytics"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Reports"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Assistant"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Settings"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Global system overview"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Energy, emissions, and system data in one view."
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "42.1 g/kWh"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Carbon intensity"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "1.8k MW"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Energy usage"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Net zero target"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Compliance score"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "A+"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Scope 1 & 2 Emissions"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "Real-time metrics from global sensor networks."
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "1D"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "1M"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "1Y"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "JAN"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "FEB"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "MAR"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "APR"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "MAY"
+    },
+    {
+      "file": "src/sections/cta/content.ts",
+      "text": "JUN"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "AI Assistant"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Interact with your data and get answers instantly"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Ask questions, explore patterns, and understand energy, emissions, and systems."
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "File"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Edit"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "View"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Window"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Fri 28 Mar 12:58"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Overview"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Live Data"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Analytics"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Reports"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Assistant"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Settings"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Climate Intelligence"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "version 2.1"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "What is the current energy distribution across sources in North America?"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "North America shows a balanced but solar-led energy distribution across its energy infrastructure."
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Energy grid activity as of Mar 2026"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Solar Farm #04"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "124 MW"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Offshore Wind"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "89 MW"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Hydro Station"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "8 MW"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Would you like me to generate a detailed report based on this data?"
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Ask about climate insights..."
+    },
+    {
+      "file": "src/sections/demo/content.ts",
+      "text": "Data is updated in real time"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "FAQ"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Answers to common questions about Atmos"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Clear answers on data collection, analysis, and how climate insights are generated."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "How is climate data collected?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Data is gathered from sensors, infrastructure systems, and external providers, then unified into a single real-time stream."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "How often is the data updated?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Data is continuously updated in real time, reflecting live changes across regions and systems."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "What kind of data can I track?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "You can monitor emissions, energy usage, industrial activity, and environmental signals across multiple regions."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "How does the platform generate insights?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "The system analyzes incoming data, detects patterns, and highlights meaningful changes you can act on."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Can I connect my own data sources?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Yes, you can integrate your own systems and combine them with external data for a complete view."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Is the data reliable?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Data is validated and processed from multiple sources to ensure accuracy and consistency."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Didn’t find what you were looking for?"
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "Reach out and we’ll help you get the answers you need."
+    },
+    {
+      "file": "src/sections/faq/content.ts",
+      "text": "support@atmos.com"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Unified System"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Bring all your data together into one clear system"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Combine your data from different sources into one place you can actually use."
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Connect all data sources"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Sync data from multiple systems"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Work as one team"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Share insights and act faster"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Catch issues early"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Spot anomalies before they grow"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Team Workflow"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Work together across teams and regions in real time"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Collaborate on data, share insights and align decisions across your entire organization."
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Share insights across teams"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Keep everyone aligned with the same data"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Collaborate in real time"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Work together without delays or silos"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Align decisions faster"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Turn insights into action instantly"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Early Alerts"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Detect potential issues before they impact your operations"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Stay ahead of risks by identifying anomalies and unusual patterns as they emerge."
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Monitor unusual patterns"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Track unexpected changes in your data"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Get instant alerts"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Be notified as soon as something shifts"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Act before it escalates"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Respond early and reduce impact"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Unified system overview"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Real-time metrics across all connected sources."
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "42.1 g/kWh"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Carbon intensity"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "42.4 g/kWh"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "42.3 g/kWh"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "42.7 g/kWh"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "1.8k MW"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Energy usage"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "1.9k MW"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "1.8k MW"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "2.0k MW"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Net zero target"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Compliance score"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "A+"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Team member"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Open profile"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Sofia Novak"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Climate Analyst"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Region"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "EU Central (Western Europe)"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Responsibility"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Emission monitoring & reporting"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "View activity"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Message"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Assign task"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Monitoring"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Emissions spike detected"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "Carbon intensity increased by"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": "+18% in EU Central (Frankfurt)"
+    },
+    {
+      "file": "src/sections/features/content.ts",
+      "text": ", driven by industrial output over the last 24 hours."
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Get in touch"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Reach out for access, questions, or partnerships."
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Contact Us"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Explore"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Home"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "About"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Features"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "FAQ"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Get this template"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Follow Us"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Instagram"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Threads"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "LinkedIn"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "X"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Legal"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Privacy Policy"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Terms of Service"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "© 2026 Atmos. All rights reserved."
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Created by"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Liana Tudakova"
+    },
+    {
+      "file": "src/sections/footer/content.ts",
+      "text": "Portrait of Liana Tudakova"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Global Signals"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Understand what’s happening across the planet"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Track emissions, energy and system activity in real time across regions"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "42.1 g/kWh"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Carbon emissions"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Industrial output"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "1.8k MW"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Energy demand"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "+18% emissions"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "EU Central"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Stable grid"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "US West"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "+9% surge"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Asia Pacific"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "A turning globe with the active regions marked"
+    },
+    {
+      "file": "src/sections/global-stats/content.ts",
+      "text": "Active regions"
+    },
+    {
+      "file": "src/sections/hero/content.ts",
+      "text": "Unified system for global environment"
+    },
+    {
+      "file": "src/sections/hero/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "How it works"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Manage your climate data from source to insights"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Collect data, process it through analysis, and surface key metrics you can track."
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Join waitlist"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Data Collection"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Collect emissions and environmental data from sensors, infrastructure, and external sources in real time."
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "System Analysis"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Analyze environmental performance, detect patterns, and monitor system behavior continuously."
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Live Metrics"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Carbon Output"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Energy Usage"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Emission Trends"
+    },
+    {
+      "file": "src/sections/how-it-works/content.ts",
+      "text": "Climate Signals"
+    },
+    {
+      "file": "src/sections/navigation/content.ts",
+      "text": "Atmos"
+    },
+    {
+      "file": "src/sections/navigation/content.ts",
+      "text": "System active"
+    },
+    {
+      "file": "src/sections/navigation/content.ts",
+      "text": "Join waitlist"
+    },
+    {
+      "file": "src/sections/not-found/content.ts",
+      "text": "Page Not Found"
+    },
+    {
+      "file": "src/sections/not-found/content.ts",
+      "text": "The page you’re looking for doesn’t exist or may have been moved."
+    },
+    {
+      "file": "src/sections/not-found/content.ts",
+      "text": "Go back home"
+    },
+    {
+      "file": "src/sections/thanks/content.ts",
+      "text": "You're in"
+    },
+    {
+      "file": "src/sections/thanks/content.ts",
+      "text": "Thanks for joining Atmos"
+    },
+    {
+      "file": "src/sections/thanks/content.ts",
+      "text": "We’ll notify you as soon as Atmos launches. Follow for updates."
+    },
+    {
+      "file": "src/sections/thanks/content.ts",
+      "text": "Threads"
+    },
+    {
+      "file": "src/sections/thanks/content.ts",
+      "text": "Instagram"
+    },
+    {
+      "file": "src/sections/thanks/content.ts",
+      "text": "LinkedIn"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Waitlist"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Get early access to Atmos"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Join the waitlist to get early access and see how global systems behave in real time."
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "contact@atmos.com"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Atmos waitlist"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Email"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Enter your email"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Your email"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Join waitlist"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Sending"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "You’re in!"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Press Send"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Try again"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Smiling woman with a dark bob, wearing a mauve blazer"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Smiling man with short dark hair and glasses, wearing a dark blazer"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Smiling woman with a dark bob, wearing a pink blazer, in warm light"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "Join"
+    },
+    {
+      "file": "src/sections/waitlist/content.ts",
+      "text": "people on the waitlist"
+    }
+  ],
+  "favicon": "5636c5d7ea634abb"
+}

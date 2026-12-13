@@ -1,0 +1,6 @@
+/* The app window picture: fades out towards its bottom; a little see-through on phones. */
+.window {
+  opacity: var(--demo-window-dim);
+  mask-image: var(--window-fade);
+  -webkit-mask-image: var(--window-fade);
+}

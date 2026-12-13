@@ -1,0 +1,38 @@
+/* The ring: rests unseen at --spacing-pulse-ring, grows to --spacing-pulse-ring-big while brightening to
+   --motion-pulse-ring-glow, fades out, then shrinks back; each move 1 s (--ease-pulse) then a 0.5 s rest. */
+.ring {
+  width: var(--spacing-pulse-ring);
+  height: var(--spacing-pulse-ring);
+  opacity: 0;
+  animation: pulse var(--motion-pulse) var(--ease-pulse) infinite;
+}
+@keyframes pulse {
+  0%,
+  11% {
+    width: var(--spacing-pulse-ring);
+    height: var(--spacing-pulse-ring);
+    opacity: 0;
+  }
+  33%,
+  44% {
+    width: var(--spacing-pulse-ring-big);
+    height: var(--spacing-pulse-ring-big);
+    opacity: var(--motion-pulse-ring-glow);
+  }
+  67%,
+  78% {
+    width: var(--spacing-pulse-ring-big);
+    height: var(--spacing-pulse-ring-big);
+    opacity: 0;
+  }
+  100% {
+    width: var(--spacing-pulse-ring);
+    height: var(--spacing-pulse-ring);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ring {
+    animation: none;
+  }
+}

@@ -1,0 +1,17 @@
+/* A thin outline drawn inside the edge; on hover the button fills white and the icon turns black. */
+.button {
+  box-shadow: inset 0 0 0 var(--spacing-hairline) var(--color-white-12);
+  transition:
+    background-color var(--motion-social) var(--ease-soft),
+    color var(--motion-social) var(--ease-soft);
+}
+.button:hover,
+.button:focus-visible {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

@@ -1,0 +1,16 @@
+/* Out of sight until on screen (data-shown is set by Reveal.tsx; before that the part is simply shown). */
+.reveal {
+  transition:
+    opacity var(--motion-reveal) var(--ease-soft) calc(var(--step) * var(--motion-reveal-step)),
+    translate var(--motion-reveal) var(--ease-soft) calc(var(--step) * var(--motion-reveal-step));
+}
+.reveal[data-shown="false"] {
+  opacity: 0;
+  translate: 0 var(--spacing-reveal-rise);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal[data-shown="false"] {
+    opacity: 1;
+    translate: 0 0;
+  }
+}

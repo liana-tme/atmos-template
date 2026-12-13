@@ -1,0 +1,30 @@
+/* The bar: clear, its backdrop softly blurred. Slides down into place on load. */
+.bar {
+  backdrop-filter: blur(var(--blur-nav));
+  -webkit-backdrop-filter: blur(var(--blur-nav));
+  animation: nav-in var(--motion-nav-in) var(--ease-spring-nav-in) var(--motion-nav-in-delay) backwards;
+  transition:
+    translate var(--motion-nav-hide) var(--ease-spring-nav-hide),
+    opacity var(--motion-nav-hide) var(--ease-spring-nav-hide);
+}
+@keyframes nav-in {
+  from {
+    translate: 0 var(--motion-nav-in-from);
+  }
+}
+/* Scrolling down: up and out of sight. */
+.hidden {
+  translate: 0 var(--motion-nav-hide-to);
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar {
+    animation: none;
+    transition: opacity var(--motion-nav-hide) linear;
+  }
+  .hidden {
+    translate: 0 0;
+  }
+}

@@ -1,0 +1,25 @@
+/* --p: how far the reveal has got (0 – 1), written by WordReveal.tsx. --n: number of words. --i: this word's place. */
+.reveal {
+  --p: 0;
+  /* Plain wrapping, as in the design. When the text changes, check the three widths for a lone last word. */
+  text-wrap: wrap;
+}
+
+/* Each word: grey, with a little room after it and under its line. */
+.word {
+  position: relative;
+  display: inline-block;
+  margin-right: var(--reveal-word-gap);
+  margin-bottom: var(--reveal-line-gap);
+  color: var(--color-text-placeholder);
+}
+
+/* Its white copy on top: comes in during the word's own share of the reveal, sharpening as it does. */
+.lit {
+  --t: clamp(0, calc(var(--p) * var(--n) - var(--i)), 1);
+  position: absolute;
+  inset: 0;
+  color: var(--color-white);
+  opacity: var(--t);
+  filter: blur(calc((1 - var(--t)) * var(--blur-reveal)));
+}

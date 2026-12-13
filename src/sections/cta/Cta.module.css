@@ -1,0 +1,27 @@
+/* The app picture fades out towards its bottom. */
+.window {
+  mask-image: var(--cta-fade);
+}
+
+/* The chart: a faint line behind, the main line in front with its area. */
+.backArea {
+  fill: url(#cta-back-area);
+  opacity: 0.04;
+}
+.backLine {
+  stroke: var(--color-accent);
+  opacity: 0.06;
+}
+.frontLine {
+  stroke: var(--color-accent);
+  opacity: 0.7;
+}
+.stopAccent {
+  stop-color: var(--color-accent);
+}
+.stopChart {
+  stop-color: var(--color-chart);
+}
+.stopClear {
+  stop-color: transparent;
+}

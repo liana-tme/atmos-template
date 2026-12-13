@@ -1,0 +1,54 @@
+/* The footer's sky: the blue glow, softly blurred, rising from below. */
+.glow {
+  background: var(--footer-glow);
+  filter: blur(var(--blur-footer-glow));
+}
+.shade {
+  background: var(--hero-shade);
+  filter: blur(var(--blur-hero-shade));
+}
+.stars {
+  mask-image: var(--hero-fade);
+}
+
+/* The big wordmark: accent, fading out towards its bottom. */
+.wordmark {
+  --fit-estimate: var(--footer-wordmark-fit);
+  --fit-share: var(--footer-wordmark-share);
+  font-family: var(--font-logo);
+  font-weight: 400;
+  line-height: var(--hero-wordmark-leading);
+  letter-spacing: -0.03em;
+  font-kerning: none;
+  background: var(--footer-wordmark);
+  background-clip: text;
+  color: transparent;
+}
+
+/* Links on hover: turn white; Contact Us and the author's name also grow an accent line across. */
+.link {
+  transition: color var(--motion-link) var(--ease-spring-link);
+}
+.link:hover,
+.link:focus-visible {
+  color: var(--color-text-primary);
+}
+.line {
+  width: 1px;
+  opacity: 0;
+  transition:
+    width var(--motion-link) var(--ease-spring-link),
+    opacity var(--motion-link) var(--ease-spring-link);
+}
+.link:hover .line,
+.link:focus-visible .line {
+  width: 100%;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link,
+  .line {
+    transition: none;
+  }
+}

@@ -1,0 +1,16 @@
+/* A card's small sky: the blue glow, film grain, the dark blurred oval, and stars fading out towards the bottom. */
+.glow {
+  background: var(--demo-glow);
+}
+.grain {
+  background-image: var(--grain);
+  opacity: var(--grain-strength);
+}
+.shade {
+  background: var(--hero-shade);
+  filter: blur(var(--blur-hero-shade));
+}
+.stars {
+  mask-image: var(--hero-fade);
+  -webkit-mask-image: var(--hero-fade);
+}
