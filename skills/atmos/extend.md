@@ -59,7 +59,7 @@ The template has three kinds. Ask which one the buyer wants (show them the match
 - A section starts with a centred heading group: a `Tag` (two or three words), a `type-h2` title and, when needed, one `type-s` line in `text-secondary`.
 - Cards are dark and quiet: a card with a picture gets its own small sky (`CardSky`, `rounded-card`, thin `white-6` outline); lists and frames use thin `white-10` lines, never heavy borders or shadows. App pictures are drawn in code (windows, menus, charts, `radius-window`), never screenshots.
 - Buttons: the glass pill (main) or the white pill (one strong action per screen), both with the starry hover. Never coloured or outlined buttons.
-- Icons: our own line icons (`Icon`, 24 grid, 1.5 lines) — new icons drawn the same way, never copied from icon sets.
+- Icons: line icons (`Icon`, 24 grid, 1.5 lines; Lucide based, see `src/components/Icon/LICENSES.md`) — new icons drawn the same way or taken from Lucide and redrawn on the same grid.
 - Photos: only the buyer's own. Alt text describes the photo in a few words; beside a visible name, "Photo of <name>". Until they arrive, make a "Your photo" placeholder of the size the layout needs: `npm run launch-check -- --new-placeholder public/images/<folder>/<name>.jpg <width>x<height>` (it is labelled with its size, and the launch check lists it until the buyer's photo replaces it). Never stock, AI or internet images.
 - Layout per width: desktop (≥ 1200), tablet (≥ 810), phone. Decide all three before coding; phone is one column.
 

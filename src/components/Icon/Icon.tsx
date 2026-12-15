@@ -1,6 +1,7 @@
 /*
  * Icon: small line icons on a 24 × 24 grid, 1.5 lines with round ends, in the current text colour.
  * Size comes from className (e.g. size-icon). New icons: lines only, same grid and line.
+ * Some icons are based on Lucide (ISC license); its license text is in LICENSES.md next to this file.
  */
 const paths = {
   // a stack of data: a cylinder with a ring around its middle

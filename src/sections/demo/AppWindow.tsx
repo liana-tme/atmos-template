@@ -7,7 +7,7 @@
  *    the selected "Assistant" item; "Settings" at the bottom.
  *  - Chat: app name and version; the visitor's question (deep blue bubble, white text, right) and the answer (glass bubble with
  *    a data block of level bars) rise in each time they come on screen; the offer; the input with its note.
- * All text in XXXS / XXS; the icons are our own line icons.
+ * All text in XXXS / XXS; the icons are the template's line icons (Icon).
  */
 import { Icon } from "@/components/Icon/Icon";
 import { Reveal } from "@/components/Reveal/Reveal";

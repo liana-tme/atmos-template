@@ -33,8 +33,7 @@ The site is **already built**. You make it yours by talking to an AI assistant t
 This is the Atmos website template by Luna UI, and the site is already built.
 Before doing anything, read AGENTS.md and skills/atmos/SKILL.md in this folder
 and follow them. Don't create a new site, don't use pictures from the internet
-and don't invent facts — ask me instead. First, run the site and give me
-the link to open it.
+and don't invent facts — ask me instead. First, run the site and show it to me.
 ```
 
 Then just say what you want in your own words — "change the title", "add my photos", "make an About page", "is my site ready to launch?". The assistant knows where everything lives, keeps the Atmos look, proposes a plan before building anything new, and tells you what is still template content.
@@ -115,7 +114,7 @@ src/styles/       tokens.css — all design values
 src/fonts/        fonts with their licenses
 public/brand/     browser-tab icons
 public/images/    photo placeholders (put your photos here, same names and sizes)
-skills/atmos/ instructions for AI assistants
+skills/atmos/     instructions for AI assistants
 scripts/          launch check
 ```
 

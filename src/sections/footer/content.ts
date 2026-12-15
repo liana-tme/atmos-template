@@ -66,7 +66,6 @@ export const footerContent: FooterContent = {
       links: [
         { label: "Privacy Policy", href: "/legal/privacy-policy" },
         { label: "Terms of Service", href: "/legal/terms-of-service" },
-        { label: "404", href: "/404" },
       ],
     },
   ],

@@ -7,8 +7,7 @@
  *   npm run launch-check -- --json       the same as JSON (for AI assistants)
  *   npm run launch-check -- --placeholders
  *                                        replace every template photo that is still on the site
- *                                        with a neutral placeholder of the same size, and remove
- *                                        the template videos (their blocks show the poster instead)
+ *                                        with a neutral placeholder of the same size
  *   npm run launch-check -- --new-placeholder public/images/team/ana.jpg 800x1000
  *                                        make a new "Your photo" placeholder of that size for a new
  *                                        block (the buyer's photo replaces it later)
@@ -373,9 +372,7 @@ if (args.has("--placeholders")) {
     } else skipped.push(p);
   }
   fs.writeFileSync(placeholdersFile, JSON.stringify(recorded, null, 2) + "\n");
-  // Sample videos are never shipped: remove them; their blocks show the poster (now a placeholder).
-  for (const v of r.videos) fs.rmSync(path.join(root, v));
-  console.log(`Replaced ${done} template image(s) with neutral placeholders; removed ${r.videos.length} template video(s).`);
+  console.log(`Replaced ${done} template image(s) with neutral placeholders.`);
   if (skipped.length) console.log(`Could not replace (do it by hand):\n${skipped.map((s) => `  - ${s}`).join("\n")}`);
   process.exit(0);
 }

@@ -52,9 +52,10 @@ The template includes fonts that are **not** covered by this license. Each font 
 - **Trispace** — SIL Open Font License 1.1
 - **Hooskai Chamfered Square** — SIL Open Font License 1.1, with the Reserved Font Name "Hooskai Chamfered Square" (use the file unchanged)
 
-The line icons are drawn for this template and are covered by this license.
-
 The license texts are in `src/fonts/` (one `OFL.txt` per font), with the sources listed in `src/fonts/README.md`. Keep them with the project.
+
+## Icons
+Some of the line icons are drawn from **Lucide** (ISC license), redrawn on the template's grid. They are not covered by this license; they come under their own open-source licenses, whose texts are in `src/components/Icon/LICENSES.md`. Keep that file with the project.
 
 ## Third-party code
 The template runs on open-source libraries — Next.js, React, Tailwind CSS, Lenis and others listed in `package.json`. They come under their own licenses (mostly MIT); Luna UI claims no rights in them, and this license does not change their terms.
