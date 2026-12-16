@@ -29,6 +29,7 @@ Every page has the same frame, placed once in `src/app/layout.tsx` — never lea
 - The **Footer** (`src/sections/footer`) at the bottom: contact, link columns, the big wordmark and the bottom line over its own sky. Add a new page to a link column (`footer/content.ts`) so it can be found.
 - Moving between pages, the new page wipes in (`globals.css`); links stay plain `<a>`.
 - A page = `src/app/<address>/page.tsx` with `metadata` (title `"<Page> — <Brand>"`, description) and one `<main>` that only puts sections in order (look at `src/app/thanks/page.tsx`).
+- Add the new address to `pages` in `src/app/sitemap.ts`. A page that shouldn't show in search results (a thank-you page) gets `robots: { index: false }` in its `metadata` instead. A new form starts with `<input {...spamTrap} />` (`useStaticForm`).
 - One `h1` per page. Section headings `h2`, card titles `h3`. Pick the look with the `type-*` style, not with the tag.
 
 ## 4. The first screen — always ask

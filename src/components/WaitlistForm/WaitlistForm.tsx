@@ -11,7 +11,7 @@
  */
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/Button/Button";
-import { useStaticForm } from "./useStaticForm";
+import { spamTrap, useStaticForm } from "./useStaticForm";
 import styles from "./WaitlistForm.module.css";
 
 export type WaitlistFormContent = {
@@ -41,6 +41,7 @@ export function WaitlistForm({ content }: { content: WaitlistFormContent }) {
 
   return (
     <form onSubmit={onSubmit} className="flex w-full max-w-form items-center gap-form-gap">
+      <input {...spamTrap} />
       <label className="flex min-w-0 flex-1 flex-col">
         <span className="sr-only">{content.field.label}</span>
         <input
