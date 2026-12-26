@@ -4,7 +4,7 @@ A dark, quiet landing page for a climate and data product, in code: **Next.js, T
 
 [![Atmos — dark, quiet landing page for a climate and data product](https://luna-atmos.vercel.app/opengraph-image.jpg)](https://luna-atmos.vercel.app)
 
-**AI-ready:** it comes with its own instructions for Claude Code, Cursor, Codex and other AI tools — tell your assistant what you want in plain words, and it keeps the Atmos look.
+**AI-ready:** it comes with its own instructions for Claude Code, Grok Build (formerly Cursor), Codex and other AI tools — tell your assistant what you want in plain words, and it keeps the Atmos look.
 
 **[Live demo](https://luna-atmos.vercel.app)** · **Free** for any number of websites · More templates at **[lunaui.co](https://lunaui.co)**
 
@@ -21,7 +21,7 @@ A dark, quiet landing page for a climate and data product, in code: **Next.js, T
 The site is **already built**. You make it yours by talking to an AI assistant that works inside this folder. You don't need to know how to code.
 
 **1. Install two apps** (once):
-- **An AI app that can work with folders.** Either the [Claude desktop app](https://claude.ai/download) — open its **Code** tab (Claude Code needs a paid Claude plan) — [Cursor](https://cursor.com) (check its current plans), or [Codex](https://openai.com/codex) by OpenAI (comes with a ChatGPT plan). In these apps the Atmos instructions load by themselves.
+- **An AI app that can work with folders.** Either the [Claude desktop app](https://claude.ai/download) — open its **Code** tab (Claude Code needs a paid Claude plan) — [Grok Build](https://grok.com/product/build) (formerly Cursor; check its current plans), or [Codex](https://openai.com/codex) by OpenAI (comes with a ChatGPT plan). In these apps the Atmos instructions load by themselves.
   This is a code project: open it in the **Code** tab — not in Claude Design, Cowork or Framer.
 - **Node.js** — the free engine that runs the site on your computer. Download the **LTS** version from [nodejs.org](https://nodejs.org) and click through the installer.
 
@@ -38,7 +38,7 @@ and don't invent facts — ask me instead. First, run the site and show it to me
 
 Then just say what you want in your own words — "change the title", "add my photos", "make an About page", "is my site ready to launch?". The assistant knows where everything lives, keeps the Atmos look, proposes a plan before building anything new, and tells you what is still template content.
 
-> **Started in a chat?** Uploading the files to a chat works for questions, but you can't see your site there while you work. Move to the **Code** tab of the Claude app (or Cursor, or Codex), open the unzipped folder and paste the message above — your site opens live and the assistant follows the template's instructions by itself.
+> **Started in a chat?** Uploading the files to a chat works for questions, but you can't see your site there while you work. Move to the **Code** tab of the Claude app (or Grok Build, or Codex), open the unzipped folder and paste the message above — your site opens live and the assistant follows the template's instructions by itself.
 
 The site first shows grey **"Your photo"** blocks — that's where your own pictures go (the template ships without photos).
 
@@ -59,7 +59,7 @@ Open **http://localhost:3000**. Changes show up in the browser as you save.
 
 ## 2. Make it yours — with AI (recommended)
 
-Open this folder in your AI coding tool (Claude Code, Cursor, Codex, Windsurf, …) and just ask in your own words:
+Open this folder in your AI coding tool (Claude Code, Grok Build, Codex, Windsurf, …) and just ask in your own words:
 
 - "Change the title on the home page to …"
 - "Put the photos from the `my-photos` folder in place"
